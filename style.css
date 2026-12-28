@@ -1,0 +1,430 @@
+/* owo */
+*{
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+}
+
+/*---------text layout----------*/
+
+h1{
+    margin: 0;
+    color: lightpink;
+    font-family: "Nunito", sans-serif;
+    font-size: 3rem;
+    text-align: start;
+}
+
+h2{
+    text-decoration: none;
+    color: lightpink;
+    font-family: "Nunito", sans-serif;    font-size: 2.5rem;
+    text-align: start;
+    line-height: 1;
+}
+
+h3{
+    height: 40px;
+    display: flex;
+    font-size: 1.4rem;
+    font-family: "Nunito", sans-serif;    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color:#4f0027;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(140, 125, 204);
+}
+
+a:hover{
+    color:#4f0027;
+}
+
+/*---------header & navbar----------*/
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    background-color: rgb(253, 246, 249);
+    padding: 0 10px;
+}
+
+header img{
+    width: 60px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: "Nunito", sans-serif;
+    color: lightpink;
+    font-weight: bold;
+    color: rgb(140, 125, 204);
+}
+
+.navbar, .dropdown li{
+    cursor: pointer;
+}
+
+.dropdown .links{
+    position: absolute;
+    display: none;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: rgb(253, 246, 249);
+    border-left: solid 1px rgb(140, 125, 204);
+    font-size: 1.1rem;
+}
+
+.dropdown:hover .links{
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.navbar a {
+    font-family: "Nunito", sans-serif;
+    color: rgb(140, 125, 204);
+    margin-right: 1rem;
+}
+
+.navbar a:hover{
+    color:#4f0027;
+}
+
+.navbar-toggle{
+    display: none;
+}
+
+@media screen and (width < 800px){
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+    }
+
+    .navbar-toggle{
+        display: block;
+        cursor: pointer;
+        font-size: 1.5rem;
+        background:rgb(253, 246, 249);
+        border: none;
+    }
+
+    .navbar{
+        display: none;
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        left: 0;
+    }
+
+    .navbar.active{
+        display: block;
+    }
+
+    .navbar .dropdown{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .navbar ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        background-color: rgb(253, 246, 249);
+        margin: 0;
+    }
+
+    .dropdown .links{
+        position: relative;
+        text-align: end;
+        border-left: none;
+        padding: 1rem 0 0 0;
+        border-right: 1px solid rgb(140, 125, 204);
+    }
+}
+
+/*---------body----------*/
+
+.wrapper{
+    max-inline-size: 1800px;
+    margin-inline: 15rem;
+    padding-bottom: 5rem;
+        
+    @media (width < 1200px) {
+        margin-inline: 5rem;
+    }
+}
+
+body{
+    color: #4f0027;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.2;
+    margin: 0;
+    background-color: rgb(253, 246, 249);
+}
+
+/*---------about me section----------*/
+
+#About-Me{
+    padding: 100px 0 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.intro-box{
+    width: 100%;
+    max-width: 1200px;
+    overflow: hidden;
+}
+
+.intro-photo-text{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    justify-content: center;
+    align-items: center;
+
+    @media (width < 800px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.intro-photo img {
+    width: 85%;
+    max-width: 500px;
+    display: block;
+    height: auto;
+    border-radius: 15px;
+    margin: 2rem;
+    place-self: center;
+}
+
+.intro-text {
+    font-size: 1.4rem;
+    margin: 0 1rem;
+}
+
+.intro-box ul{
+    line-height: 2;
+}
+
+.intro-box li::marker{
+    content: "🌸";
+}
+
+/*---------work experience section----------*/
+
+.work-history{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.job {
+    border-top: 1px solid lightpink;
+    padding: 30px 0px;
+    display: grid;
+    grid-template-columns: 0.1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 75px;
+
+    @media (width < 800px) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+.job img{
+    place-self: center;
+    width: 180px;
+    height: auto;
+    border-radius: 15%;
+    border: solid 2px lightpink;
+}
+
+.job-title-date {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Vertically centers them if font sizes differ */
+}
+
+.job b{
+    font-size: 1.3rem;
+    font-family: "Nunito", sans-serif;
+}
+
+.job i{
+    font-size: 1rem;
+    font-family: "Nunito", sans-serif;
+}
+
+.job ul{
+    margin-block-start: 0;
+}
+
+/*---------projects section--------*/
+
+.projects-grid {
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    flex-shrink: 0;
+    width: 350px;
+    box-shadow: 0 8px 20px rgb(239, 232, 223);
+}
+
+.project-card:hover {
+    background-color: #eaeaea;
+}
+
+.large-project-card:hover {
+    background-color: #eaeaea;
+}
+
+.large-project-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    flex-shrink: 0;
+    width: 350px;
+    box-shadow: 0 8px 20px rgb(239, 232, 223);
+}
+
+.project-card img {
+    display: block;
+    align-items: center;
+    width: 100%; 
+    height: 250px;  
+    object-fit: cover;
+}
+
+.large-project-card img {
+    display: block;
+    align-items: center;
+    width: 100%; 
+    height: 400px;  
+    object-fit: cover;
+}
+
+.project-card-text {
+    color:#4f0027;
+    padding: 0 10px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+/*---------projects pages--------*/
+
+.projects-layout{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 50px;
+
+    @media (width < 800px) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+.projects{
+    margin: 80px 0 30px 0;
+}
+
+.projects-layout h2{
+    margin: 10px 0;
+}
+
+.projects-layout img{
+    margin: 10px 0 0 0;
+    display: block;
+    width: 100%;
+    place-self: center;
+}
+
+.projects-layout p{
+    justify-content: center;
+    align-items: center;
+}
+
+.section-header{
+    display: flex;
+    align-items:center;
+    gap: 25px;
+    width: 100%;
+}
+
+.header-line{
+    flex: 1;
+    height: 1px;
+    background-color: lightpink;
+}
+
+/*---------personal section--------*/
+
+.personal-grid {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+.column {
+    flex-shrink: 0;
+    width: 25%;
+    padding: 0 4px;
+    float: left;
+}
+
+.column img {
+    width: 100%;
+    margin-top: 8px;
+    vertical-align: middle;
+    border-radius: 5px;
+}
+
+
+
+/*---------footer--------*/
+
+footer{
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    font-family: "Nunito", sans-serif;
+    min-height: 50px;
+    background-color: lightpink;
+    padding: 15px;
+}
+

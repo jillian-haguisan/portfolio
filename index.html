@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link href="style.css" rel="stylesheet">
+    <meta charset="UTF-8">
+
+    <body>
+        <head>
+            <title> Jillian's Portfolio :3 </title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+        </head>
+        
+        <header>
+            <div class="logo">
+                <img src="images/logo.png" alt="logo">
+                <p>Jillian Haguisan</p>
+            </div>
+            <button class="navbar-toggle" 
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-navbar">
+                ☰
+            </button>
+            <nav class="navbar" id="main-navbar" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="#About-Me">Home</a></li>
+                    <li><a href="Jillian Haguisan Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+                    <li><a href="#Work-Experience">Work Experience</a></li>
+                    <li class="dropdown"><a href="#Projects">Projects</a>
+                        <ul class="links">
+                            <li><a href="projects/Laundry_Folder.html">Laundry Folder</a></li>
+                            <li><a href="projects/CMSR.html">CMSR</a></li>
+                            <li><a href="projects/Yinz_Bus.html">Yinz Bus</a></li>
+                            <li><a href="projects/Egg_Toy.html">Egg Toy</a></li>
+                            <li><a href="projects/Transformable_Furniture.html">Nighstand-Table</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#Personal">Personal</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="wrapper">
+        <main>
+            <!------------About Me-------------->
+            <section id="About-Me">
+                <div class="intro-box">
+                    <div class="intro-photo-text">
+                        <div class="intro-photo">
+                            <img src="images/cover.jpg" alt="Cover Photo">
+                            </div>
+                            
+                        <div class="intro-text">                
+                            <h1> Hi! :3 I'm Jill</h1>
+                            <p>I'm a mechanical engineer passionate about product development in the consumer goods industry. My skills are in design, CAD, CAE, and FEA.</p>
+                            <p><u>Fun Facts:</u></p>
+                            <ul>
+                                <li>My current project is building this website :P</li>
+                                <li>I'm a biggg fan of Kirby & axolotls</li>
+                                <li>I'm 50% trilingual..! (100% English, 30% Tagalog, 20% French)</li>
+                            </ul>
+                            <p><a href="mailto:jillianhaguisan@gmail.com"> Email</a> | <a href="https://www.linkedin.com/in/jillian-haguisan/" target="blank">LinkedIn</a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!------------Experience------------->
+            <section id="Work-Experience">
+                <h2>Work Experience</h2>
+                <div class="work-history">
+                    <div class="job">
+                        <img src="images/gm.webp" alt="General Motors company logo">
+                        <div>
+                            <div class="job-title-date">
+                                <p><b>1st Rotation: Safety Performance Integration Engineer</b></p>
+                                <p><i>July 2027 - Present</i></p>
+                            </div>
+                            <ul>
+                                <li>Using CAE and FEA software to assess vehicle performance & evaluate design changes</li>
+                            </ul>
+                        </div>
+                    </div>                    
+                    
+                    <div class="job">
+                        <img src="images/cmu_meche.png" alt="CMU Department of Mechanical Engineering department logo">
+                        <div>
+                            <div class="job-title-date">
+                                <p><b>Graduate TA for 24-672: DIY Design & Fabrication</b></p>
+                                <p><i>January - May 2026</i></p>
+                            </div>
+                            <ul>
+                                <li>Helped organize & run biweekly project assignments on product/industrial design</li>
+                            </ul>
+
+                            <div class="job-title-date">
+                                <p><b>Woodshop & Makerspace Student Worker</b></p>
+                                <p><i>August 2024 - May 2026</i></p> 
+                            </div>
+                            <ul>
+                                <li>Maintained the woodshop machines, 3D-printers, and laser cutters/engravers at <a href="https://engineering.cmu.edu/techspark/" target="_blank" rel="noopener">TechSpark</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="job">
+                        <img src="images/sharkninja.png" alt="SharkNinja company logo">
+                        <div>
+                            <div class="job-title-date">
+                                <p><b>R&D Mechanical Engineer Co-op</b></p>
+                                <p><i>July - December 2025</i></p>
+                            </div>    
+                            <ul>
+                                <li>Iterated CAD designs in SolidWorks/Creo & 3D-printed rapid prototypes for <a href="https://www.sharkninja.com/ninja-slushi-twist-slushie-machine-in-purple-10-servings/FS701PU.html?dwvar_FS701PU_color=4f3b4f" target="_blank" rel="noopener">SLUSHi Twist</a></li>
+                                <li>Made a lot of slushies (to varying degrees of success)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!--
+                    <div class="job">
+                        <img src="images/coopersurgical.jfif" alt="CooperSurgical company logo">
+                        <div>
+                            <div class="job-title-date">
+                                <p><b>Manufacturing Engineering Intern</b></p>
+                                <p><i>May - August 2024</i></p>
+                            </div>
+                            <ul>
+                                <li>Drafted SolidWorks CAD technical drawings for company products & manufacturing tools</li>
+                            </ul>
+                        </div>
+                    </div>
+                    -->
+                </div>
+            </section>
+
+            <!------------Projects------------->
+            <section id="Projects">
+                <h2>Projects</h2>
+                <p>Click each card for more info!</p>
+                <div class="projects-grid">
+                    <div class="project-card"> 
+                        <a href="projects/Electromechanical_Systems.html">
+                            <img src="images/laundry_capstone_expo.png" alt="Electromechanical Systems capstone project of an automated laundry folder">
+                            <h3>Electromechanical <br>Systems Capstone</h3>
+                            <p class="project-card-text"> 4-DOF automated laundry-folder capable of folding t-shirts within 15s</p>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <a href="projects/CMSR.html">
+                            <img src="images/cmsr_professional_pic.png" alt="Carnegie Mellon Solar Racing (CMSR) boat on water during competition">
+                            <h3>Carnegie Mellon <br>Solar Racing (CMSR)</h3>
+                            <p class="project-card-text">We make & race 17’ solar-powered boats for competition!</p>
+                        </a>
+                    </div>
+
+                    <div class="project-card">
+                        <a href="projects/Yinz_Bus.html">
+                            <img src="images/yinz_bus.png" alt="Wooden laser-cut map of Pittsburgh with geographical landmarks and bus lines">
+                            <h3>Yinz Bus</h3>
+                            <p class="project-card-text">A topographical map of Pittsburgh that tracks bus lines in real-time</p>
+                        </a>
+                    </div>
+
+                    <div class="large-project-card">  
+                        <a href="projects/Egg.html">
+                            <img src="images/egg_toy_cad.png" alt="Exploded view of a 3D-CAD model of an egg-shaped toy">
+                            <h3>3D-Printed Startup Prototype</h3>
+                            <p class="project-card-text">Comissioned to design a 3D-printed egg-shaped wobbly toy</p>
+                        </a>                            
+                    </div>
+
+                    <div class="large-project-card">
+                        <a href="projects/Product_Design.html">
+                            <img src="images/nightstand_default.jpg" alt="Product Design capstone project of a dual-funcitonal nightstand/bedside table">
+                            <h3>Product Design Capstone</h3>
+                            <p class="project-card-text">Dual-functional nightstand & overbed table</p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+
+            <!----------Creative Hobbies------->
+            <section id="Personal">
+                <h2>Personal</h2>
+                <p>Drawing, sewing, woodworking</p>
+                <div class="personal-grid">
+                    <div class="column">
+                        <img src="images/hobbies/pinay_drawing.png" alt="Drawing of a Filipina woman in a traditional Maria Clara gown">
+                        <img src="images/hobbies/hands_drawing.png" alt="B&W sketches of diverse range of hands in various positions">
+                    </div>
+                    <div class="column">
+                        <img src="images/hobbies/anniversary_drawing.png" alt="Cartoon drawing of a couple playing video games at night on the couch.">
+                        <img src="images/jewelry_box.png" alt="">
+                        <img src="images/bench_performace.png" alt="">
+                        <img src="images/welding_outfit.webp" alt="">
+                    </div>
+                    <div class="column">
+                        <img src="images/hobbies/miku_drawing.png" alt="Fanart of Vocaloid idol Hatsune Miku"
+                        ><img src="images/jewelry_box_open.jpg" alt="">
+                        <img src="images/bench_drawing.png" alt="">
+                        <img src="images/woodshop.webp" alt="">
+                        
+                    </div>
+                    <div class="column">
+                        <img src="images/hobbies/gravity_falls_drawing.png" alt="Fanart of the Disney T.V. show Gravity Falls.">
+                        <img src="images/jewelry_box_drawing.png" alt="">     
+                        <img src="images/wooden_bird.gif" alt="">
+                    </div>
+                </div>
+            </section>
+        </main>
+        </div>
+
+        <footer>
+            <p> Made by Jillian Haguisan ༼ つ◕_◕༽つLast updated December 2026</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
