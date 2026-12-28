@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link href="../style.css" rel="stylesheet">
+    <meta charset="UTF-8">
+
+    <body>
+        <head>
+            <title>CMSR</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+        </head>
+        
+        <header>
+            <div class="logo">
+                <img src="../images/logo.png" alt="logo">
+                <p>Jillian Haguisan</p>
+            </div>
+            <button class="navbar-toggle" 
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-navbar">
+                ☰
+            </button>
+            <nav class="navbar" id="main-navbar" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="../index.html#About-Me">Home</a></li>
+                    <li><a href="../Jillian Haguisan Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+                    <li><a href="../index.html#Work-Experience">Work Experience</a></li>
+                    <li class="dropdown"><a href="../index.html#Projects">Projects</a>
+                        <ul class="links">
+                            <li><a href="Laundry_Folder.html">Laundry Folder</a></li>
+                            <li><a href="CMSR.html">CMSR</a></li>
+                            <li><a href="Yinz_Bus.html">Yinz Bus</a></li>
+                            <li><a href="Egg_Toy.html">Egg Toy</a></li>
+                            <li><a href="Transformable_Furniture.html">Nighstand-Table</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="../index.html#Personal">Personal</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="wrapper">
+        <main>
+            <h1 class="projects">Carnegie Mellon Solar Racing (CMSR)</h1>
+            <div class="projects-layout">
+                <div>
+                    <div class="section-header">
+                        <h2>Background</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    <p>CMSR works on the hands-on fabrication of a 17ft solar-powered boat for competitive racing through the organization <a href="https://solarsplash.com/" target="blank">SOLAR SPLASH</a>.</p>
+                    <p>There are four subteams in CMSR: optimization, propulsion, power, and hull.</p>
+                    <p>I was the Hull Lead for 3 years and President for 1 year, leading the hull fabrication & organization.</p>
+                </div>
+                <img src="../images/cmsr_on_water.png" alt="CMSR boat racing on water during competition">
+                <div>
+                    <img src="../images/cmsr_boat_cad.png" alt="">
+                    <img src="../images/cmsr_boat_cfd.png" alt="">
+                    <img src="../images/cmsr_fabrication_foam_layers.png" alt="">
+                </div>
+                <div>
+                    <div class="section-header">
+                        <h2>Process</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    <p>To summarize:</p>
+                    <ol>
+                        <li>Designing hull shape, considering previous/existing models</li>
+                        <li>Creating 3D CAD model of boat in SolidWorks and analyzing stresses using FEA</li>
+                        <li>Simulating CAD model of boat in ANSYS Fluent to minimize drag coefficient</li>
+                        <li>Performing wet carbon-fiber layups in the shop​</li>
+                        <li>Working hands-on in the main CMSR shop, machine shop, and woodshop</li>
+                    </ol>
+                    <p>In between designing & fabricating a new boat, our team analyzed ways to improve an existing boat, such as by reducing the weight or using stronger supports for components.</p>
+                </div>
+                <div>
+                    <div class="section-header">
+                        <h2>My Contributions</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    <ul>
+                        <li>Led the hands-on fabrication & development of a 17’ boat for competitive racing in parallel with other subteams</li>
+                        <li>Designed 3D-CAD models in SolidWorks; ran Ansys Fluent CFD simulations to reduce hydrodynamic drag</li>
+                        <li>Used manual machining to replace outsourced components with custom-made parts, reducing weight by >20lbs</li>
+                        <li>Prepared Gantt chart to outline workstream priorities and deadlines for each development cycle</li>
+                    </ul>
+                </div>
+                <img src="../images/cmsr_fabrication_partall.png" alt="">
+            </div>
+        </main>
+        </div>
+
+        <footer>
+            <p> Made by Jillian Haguisan ༼ つ◕_◕༽つLast updated December 2026</p>
+        </footer>
+
+        <script src="../script.js"></script>
+    </body>
+</html>
