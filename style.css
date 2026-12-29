@@ -111,7 +111,7 @@ header img{
     display: none;
 }
 
-@media screen and (max-width: 800px){
+@media screen and (max-width: 850px){
 
     header{
         display: flex;
@@ -193,7 +193,7 @@ body{
     align-items: center;
     justify-content: center;
         
-    @media screen and (max-width: 800px) {
+    @media screen and (max-width: 850px) {
         min-height: 160svh;
     }
 }
@@ -210,7 +210,7 @@ body{
     justify-content: center;
     align-items: center;
 
-    @media (width < 800px) {
+    @media (width < 850px) {
         grid-template-columns: 1fr;
     }
 }
@@ -262,7 +262,7 @@ body{
     align-items: center;
     gap: 75px;
 
-    @media (width < 800px) {
+    @media (width < 850px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
@@ -362,7 +362,7 @@ body{
     justify-content: center;
     gap: 50px;
 
-    @media (width < 800px) {
+    @media (width < 850px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
