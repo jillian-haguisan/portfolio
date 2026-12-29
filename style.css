@@ -194,7 +194,7 @@ body{
     justify-content: center;
         
     @media screen and (max-width: 850px) {
-        min-height: 160svh;
+        min-height: 165svh;
     }
 }
 
@@ -210,7 +210,7 @@ body{
     justify-content: center;
     align-items: center;
 
-    @media (width < 850px) {
+    @media screen and (max-width: 850px) {
         grid-template-columns: 1fr;
     }
 }
@@ -222,6 +222,10 @@ body{
     border-radius: 15px;
     margin: 2rem;
     place-self: center;
+
+    @media screen and (max-width: 850px) {
+        width: 70%;
+    }
 }
 
 .intro-text {
