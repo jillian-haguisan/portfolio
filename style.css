@@ -75,8 +75,6 @@ header img{
     color: rgb(140, 125, 204);
 }
 
-
-
 .dropdown .links{
     position: absolute;
     display: none;
@@ -195,8 +193,8 @@ body{
     align-items: center;
     justify-content: center;
         
-    @media (width < 800px) {
-        min-height: 150svh;
+    @media screen and (max-width: 800px) {
+        min-height: 160svh;
     }
 }
 
