@@ -5,7 +5,7 @@
 
     <body>
         <head>
-            <title>CMSR</title>
+            <title>Automated Laundry Folder</title>
             <link rel="preconnect" href="https://fonts.googleapis.com">
             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
             <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
@@ -24,16 +24,16 @@
             </button>
             <nav class="navbar" id="main-navbar" aria-label="Primary Navigation">
                 <ul>
-                    <li><a href="../index.html#About-Me">Home</a></li>
+                    <li><a href="../index.html">Home</a></li>
                     <li><a href="../Jillian Haguisan Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
                     <li><a href="../index.html#Work-Experience">Work Experience</a></li>
                     <li class="dropdown"><a href="../index.html#Projects">Projects</a>
                         <ul class="links">
                             <li><a href="Laundry_Folder.html">Laundry Folder</a></li>
                             <li><a href="CMSR.html">CMSR</a></li>
-                            <li><a href="Yinz_Bus.html">Yinz Bus</a></li>
+                            <li><a href="Yinz_Bus.html">YINZ BUS</a></li>
                             <li><a href="Egg_Toy.html">Egg Toy</a></li>
-                            <li><a href="Transformable_Furniture.html">Nighstand-Table</a></li>
+                            <li><a href="Transformable_Furniture.html">Transformable Furniture</a></li>
                         </ul>
                     </li>
                     <li><a href="../index.html#Personal">Personal</a></li>
@@ -43,51 +43,64 @@
         
         <div class="wrapper">
         <main>
-            <h1 class="projects">Carnegie Mellon Solar Racing (CMSR)</h1>
+            <div class="project-title">
+                <h1 class="projects">Electromechanical Systems Capstone:<br> Automated Laundry Folder</h1>
+                <i>January - May 2026</i>
+            </div>
             <div class="projects-layout">
                 <div>
                     <div class="section-header">
                         <h2>Background</h2>
                         <div class="header-line"></div>
                     </div>
-                    <p>CMSR works on the hands-on fabrication of a 17ft solar-powered boat for competitive racing through the organization SOLAR SPLASH.</p>
-                    <p>There are four subteams in CMSR: optimization, propulsion, power, and hull.</p>
-                    <p>I was the Hull Lead for 3 years and President for 1 year, leading the hull fabrication & organization.</p>
+                    <p>Created for our <i>24-671 Special Topics: Electromechanical Systems Design</i> Graduate capstone course. We wanted to create something more on the "fun" side.</p>
+                    <p>Our folding system is capable of folding along both the x-axis and y-axis using servo motors. Additionally, each side of folders can expand/retract using DC motors to accommodate different-sized folds.</p>
+                    <p>The user can select what size-fold they want using the UI.</p>
                 </div>
-                <img src="../images/cmsr_on_water.png" alt="CMSR boat racing on water during competition">
-                <div>
-                    <img src="../images/cmsr_boat_cad.png" alt="">
-                    <img src="../images/cmsr_boat_cfd.png" alt="">
-                    <img src="../images/cmsr_fabrication_foam_layers.png" alt="">
+
+                <div class="video-container">
+                    <video width="400" controls>
+                        <source src="../images/laundry_capstone_vid.mov" type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
                 </div>
+
+                <div class="image-caption">
+                    <img src="../images/laundry_capstone_prototype1.png" alt="">
+                    <i>Prototype 1</i>
+                    <img src="../images/laundry_capstone_prototype2.png" alt="">
+                    <i>Prototype 2</i>
+                </div>
+                
                 <div>
                     <div class="section-header">
-                        <h2>Process</h2>
+                        <h2>Fabrication</h2>
                         <div class="header-line"></div>
                     </div>
-                    <p>To summarize:</p>
+                    <p>I was the main fabricator for this project. The first prototype was made out of cardboard and hardboard due. All of the pieces were laser-cut and then hot glued together. The motor housing and rods were 3D-printed, and the base was built from t-slot aluminum alloy frames that were cut using manual machining. </p>
+                    <p>For the first cardboard prototype, the folding mechanism was tested on a t-shirt to verify that the design would actually work and the folding panels would not deform under the weight of the garment.</p>
+                    <p>The folding system in Prototype 1 proved to be super flimsy, resulting in poor folding. Prototype 2 aimed to reduce the deflection that was apparent in Prototype 1 through the following design changes:
                     <ol>
-                        <li>Designing hull shape, considering previous/existing models</li>
-                        <li>Creating 3D CAD model of boat in SolidWorks and analyzing stresses using FEA</li>
-                        <li>Simulating CAD model of boat in ANSYS Fluent to minimize drag coefficient</li>
-                        <li>Performing wet carbon-fiber layups in the shop​</li>
-                        <li>Working hands-on in the main CMSR shop, machine shop, and woodshop</li>
+                        <li>Added supports to the folding axles</li>
+                        <li>Used two translational motors instead of one</li>
+                        <li>Reduced the weight of the large folders to lower motor torque</li>
+                        <li>Increased axle diameter to increase stiffness</li>
+                        <li>Changed the flat slats to u-beams to reduce deflection</li>
                     </ol>
-                    <p>In between designing & fabricating a new boat, our team analyzed ways to improve an existing boat, such as by reducing the weight or using stronger supports for components.</p>
+                    </p>
                 </div>
+
                 <div>
                     <div class="section-header">
                         <h2>My Contributions</h2>
                         <div class="header-line"></div>
                     </div>
                     <ul>
-                        <li>Led the hands-on fabrication & development of a 17’ boat for competitive racing in parallel with other subteams</li>
-                        <li>Designed 3D-CAD models in SolidWorks; ran Ansys Fluent CFD simulations to reduce hydrodynamic drag</li>
-                        <li>Used manual machining to replace outsourced components with custom-made parts, reducing weight by >20lbs</li>
-                        <li>Prepared Gantt chart to outline workstream priorities and deadlines for each development cycle</li>
+                        <li>Led fabrication & assembly using 3D-printed custom Onshape parts, manual machining, and laser-cutting</li>
+                        <li>Performed SolidWorks FEA on folder-subsystems to validate mechanical design & material selection</li>
                     </ul>
                 </div>
-                <img src="../images/cmsr_fabrication_partall.png" alt="">
+                <img src="../images/laundry_capstone_poster.png" alt="">
             </div>
         </main>
         </div>
