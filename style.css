@@ -219,10 +219,11 @@ body{
 
 .intro-photo img {
     width: 325px;
+    max-width: 100%;
     display: block;
     height: auto;
     border-radius: 15px;
-    margin: 2rem;
+    margin: 2rem auto;
     place-self: center;
     
     @media screen and (max-width: 600px) {
