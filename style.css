@@ -178,7 +178,7 @@ header img{
 .wrapper{
     max-inline-size: 1800px;
     margin-inline: auto;
-    padding-inline: clamp(2rem, 10vw, 15rem);
+    padding-inline: clamp(2rem, 5vw, 10rem);
     padding-bottom: 5rem;
 }
 
@@ -219,7 +219,6 @@ body{
 
 .intro-photo img {
     width: 325px;
-    max-width: 100%;
     display: block;
     height: auto;
     border-radius: 15px;
