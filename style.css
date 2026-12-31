@@ -17,6 +17,10 @@ h1{
     font-family: "Nunito", sans-serif;
     font-size: 3rem;
     text-align: start;
+    
+    @media (max-width: 768px) {
+        font-size: 2.5rem;
+    }
 }
 
 h2{
@@ -25,6 +29,10 @@ h2{
     font-family: "Nunito", sans-serif;    font-size: 2.5rem;
     text-align: start;
     line-height: 1;
+
+    @media (max-width: 768px) {
+        font-size: 2rem;
+    }
 }
 
 h3{
@@ -57,7 +65,7 @@ header{
     align-items: center;
     position: fixed;
     top: 0;
-    background-color: rgb(253, 246, 249);
+    background-color: #fdf6f9;
     padding: 0 10px;
 }
 
@@ -70,9 +78,9 @@ header img{
     align-items: center;
     gap: 5px;
     font-family: "Nunito", sans-serif;
-    color: lightpink;
+    color: #ffb6c1;
     font-weight: bold;
-    color: rgb(140, 125, 204);
+    color: #8c7dcc;
 }
 
 .dropdown .links{
@@ -80,8 +88,8 @@ header img{
     display: none;
     margin: 0;
     padding: 0.5rem 1rem;
-    background-color: rgb(253, 246, 249);
-    border-left: solid 1px rgb(140, 125, 204);
+    background-color: #fdf6f9;
+    border-left: solid 1px #8c7dcc;
     font-size: 1.1rem;
 }
 
@@ -98,7 +106,7 @@ header img{
 
 .navbar a {
     font-family: "Nunito", sans-serif;
-    color: rgb(140, 125, 204);
+    color: #8c7dcc;
     margin-right: 1rem;
 
 }
@@ -109,6 +117,7 @@ header img{
 
 .navbar-toggle{
     display: none;
+    color:#8c7dcc;
 }
 
 @media screen and (max-width: 850px){
@@ -168,16 +177,9 @@ header img{
 
 .wrapper{
     max-inline-size: 1800px;
-    margin-inline: 15rem;
+    margin-inline: auto;
+    padding-inline: clamp(2rem, 10vw, 15rem);
     padding-bottom: 5rem;
-
-    @media (max-width: 1200px) {
-        margin-inline: 5rem;
-    }
-        
-    @media (max-width: 600px) {
-        margin-inline: 2rem;
-    }
 }
 
 body{
@@ -186,7 +188,7 @@ body{
     font-size: 1.2rem;
     line-height: 1.3;
     margin: 0;
-    background-color: rgb(253, 246, 249);
+    background-color: #fdf6f9;
 }
 
 /*---------about me section----------*/
@@ -203,21 +205,20 @@ body{
     width: 100%;
     max-width: 1200px;
     overflow: hidden;
-}
-
-.intro-photo-text{
     display: grid;
     grid-template-columns: 0.5fr 1fr;
     justify-content: center;
     align-items: center;
 
-    @media screen and (max-width: 1300px) {
+    @media screen and (max-width: 900px) {
         grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
     }
 }
 
 .intro-photo img {
-    width: 350px;
+    width: 325px;
     display: block;
     height: auto;
     border-radius: 15px;
