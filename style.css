@@ -111,7 +111,7 @@ header img{
     display: none;
 }
 
-@media (max-width: 900px){
+@media screen and (max-width: 850px){
 
     header{
         display: flex;
@@ -168,12 +168,15 @@ header img{
 
 .wrapper{
     max-inline-size: 1800px;
-    margin-inline: 10rem;
+    margin-inline: 15rem;
     padding-bottom: 5rem;
-    margin-top: 72px;
-        
-    @media (max-width: 900px) {
+
+    @media (max-width: 1200px) {
         margin-inline: 5rem;
+    }
+        
+    @media (max-width: 600px) {
+        margin-inline: 2rem;
     }
 }
 
@@ -189,14 +192,11 @@ body{
 /*---------about me section----------*/
 
 #About-Me{
+    padding-top: 2rem;
     min-height: 100svh;
     display: flex;
     align-items: center;
     justify-content: center;
-        
-    @media (max-width: 900px) {
-        min-height: 165svh;
-    }
 }
 
 .intro-box{
@@ -211,21 +211,21 @@ body{
     justify-content: center;
     align-items: center;
 
-    @media (max-width: 900px) {
+    @media screen and (max-width: 1300px) {
         grid-template-columns: 1fr;
     }
 }
 
 .intro-photo img {
-    width: 85%;
+    width: 350px;
     display: block;
     height: auto;
     border-radius: 15px;
     margin: 2rem;
     place-self: center;
-
-    @media (max-width: 900px) {
-        width: 70%;
+    
+    @media screen and (max-width: 600px) {
+        width: 95%;
     }
 }
 
@@ -240,11 +240,12 @@ body{
 
 .intro-box ul{
     margin-block-start: -1rem;
-    line-height: 2;
+    line-height: 1.5;
 }
 
 .intro-box li{
     padding-left: 8px;
+    margin-bottom: 0.5rem;
 }
 
 .intro-box li::marker{
@@ -267,7 +268,7 @@ body{
     align-items: center;
     gap: 75px;
 
-    @media (max-width: 900px) {
+    @media (max-width: 850px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
@@ -367,7 +368,7 @@ body{
     justify-content: center;
     gap: 50px;
 
-    @media (max-width: 900px) {
+    @media (max-width: 850px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
