@@ -111,7 +111,7 @@ header img{
     display: none;
 }
 
-@media screen and (max-width: 850px){
+@media (max-width: 768px){
 
     header{
         display: flex;
@@ -168,10 +168,10 @@ header img{
 
 .wrapper{
     max-inline-size: 1800px;
-    margin-inline: 15rem;
+    margin-inline: 10rem;
     padding-bottom: 5rem;
         
-    @media (width < 1200px) {
+    @media (max-width: 768px) {
         margin-inline: 5rem;
     }
 }
@@ -193,7 +193,7 @@ body{
     align-items: center;
     justify-content: center;
         
-    @media screen and (max-width: 850px) {
+    @media (max-width: 768px) {
         min-height: 165svh;
     }
 }
@@ -210,7 +210,7 @@ body{
     justify-content: center;
     align-items: center;
 
-    @media screen and (max-width: 850px) {
+    @media (max-width: 768px) {
         grid-template-columns: 1fr;
     }
 }
@@ -223,7 +223,7 @@ body{
     margin: 2rem;
     place-self: center;
 
-    @media screen and (max-width: 850px) {
+    @media (max-width: 768px) {
         width: 70%;
     }
 }
@@ -266,7 +266,7 @@ body{
     align-items: center;
     gap: 75px;
 
-    @media (width < 850px) {
+    @media (max-width: 768px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
@@ -366,7 +366,7 @@ body{
     justify-content: center;
     gap: 50px;
 
-    @media (width < 850px) {
+    @media (max-width: 768px) {
         grid-template-columns: 1fr;
         gap: 25px;
     }
