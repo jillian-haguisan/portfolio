@@ -217,7 +217,7 @@ body{
     }
 }
 
-.intro-photo img {
+.intro-photo {
     width: 325px;
     display: block;
     height: auto;
