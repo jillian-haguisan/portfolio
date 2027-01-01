@@ -36,7 +36,7 @@ h2{
 }
 
 h3{
-    height: 40px;
+    height: 2.5rem;
     display: flex;
     font-size: 1.4rem;
     font-family: "Nunito", sans-serif;    text-align: center;
@@ -315,7 +315,9 @@ body{
 /*---------projects section--------*/
 
 .projects-grid {
-    max-width: 100%;
+    /*change inline size & margin inline if projects are added/removed*/
+    max-inline-size: 1200px;
+    margin-inline: auto;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -457,6 +459,68 @@ body{
     border-radius: 5px;
 }
 
+#lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.column img:hover {
+    border: 2px lightpink solid;
+    cursor: url('images/Aesthetic-Link-Select.png'), pointer;
+}
+
+#lightbox-img {
+    max-width: clamp(60%, 75vw, 85%);
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+#close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    color:#ffb6c1;
+    font-size: 40px;
+    cursor: url('images/Aesthetic-Link-Select.png'), pointer;
+}
+
+#prev, #next {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 1002;
+
+    background: transparent;
+    border: none;
+    color: #ffb6c1;
+
+    font-size: 40px;
+    cursor: url('images/Aesthetic-Link-Select.png'), pointer;
+
+    display: block;
+    padding-inline: clamp(3px, 1vw, 15px);
+}
+
+#prev {
+    left: 10px;
+}
+
+#next {
+    right: 10px;
+}
 
 
 /*---------footer--------*/
